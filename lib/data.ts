@@ -4,6 +4,8 @@ import {
   SiLaravel,
   SiWordpress,
   SiWoocommerce,
+  SiWix,
+  SiJoomla,
   SiTypescript,
   SiJavascript,
   SiNodedotjs,
@@ -25,6 +27,8 @@ export const skills = [
   { icon: SiLaravel, text: "Laravel" },
   { icon: SiWordpress, text: "WordPress" },
   { icon: SiWoocommerce, text: "WooCommerce" },
+  { icon: SiWix, text: "Wix" },
+  { icon: SiJoomla, text: "Joomla" },
   { icon: SiTypescript, text: "TypeScript" },
   { icon: SiJavascript, text: "JavaScript" },
   { icon: SiNodedotjs, text: "Node.js" },
@@ -206,11 +210,11 @@ export const logoText = "@aakhan";
 export const marketingHeadlines = {
   mainHeadline: "Full Stack Web Developer | 10+ Years Experience",
   subHeadline:
-    "I build custom Shopify apps, Shopify Functions and checkout extensions, and customize Online Store 2.0 themes for multi-store Shopify Plus brands. Before Shopify, I spent a decade building WordPress, WooCommerce and Laravel sites for US and Canadian clients, including Essence, U.S. Dermatology Partners and Cointelegraph, and led delivery teams of up to 15 people. Stack: Shopify (Liquid, Functions, Checkout UI extensions, GraphQL Admin API, Polaris), PHP and Laravel, TypeScript, Node.js, React, Next.js and Tailwind CSS.",
+    "I build and maintain websites and eCommerce stores end to end: custom themes and plugins, apps, integrations and back-end systems. I work across Shopify (custom apps, Shopify Functions, checkout extensions and Online Store 2.0 themes), WordPress and WooCommerce (custom themes and plugins), Wix and Joomla, as well as custom PHP/Laravel and JavaScript applications. Over 10+ years I have delivered for US and Canadian clients, including Essence, U.S. Dermatology Partners, Cointelegraph and NOBL Travel, and led delivery teams of up to 15 people. Stack: PHP, Laravel, JavaScript, TypeScript, Node.js, React, Next.js, Tailwind CSS, MySQL and PostgreSQL.",
 };
 
 export const websiteMetadata = {
   title: "Awais Ahmed Khan | Full Stack Web Developer",
   description:
-    "Full stack web developer with 10+ years in eCommerce, specializing in Shopify: custom Shopify apps, Shopify Functions, checkout extensions and Online Store 2.0 themes, plus WordPress, WooCommerce and Laravel.",
+    "Full stack web developer with 10+ years building websites and eCommerce stores on Shopify, WordPress, WooCommerce, Wix and Joomla, plus custom PHP/Laravel and JavaScript applications.",
 };
