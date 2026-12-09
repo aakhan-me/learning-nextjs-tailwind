@@ -1,97 +1,43 @@
 import {
-  SiTypescript,
-  SiJavascript,
-  SiReact,
-  SiNextdotjs,
-  SiHtml5,
-  SiCss3,
-  SiAmazonaws,
-  SiFirebase,
-  SiGit,
-  SiBootstrap,
-  SiMui,
-  SiTailwindcss,
+  SiShopify,
   SiPhp,
   SiLaravel,
   SiWordpress,
-  SiJoomla,
+  SiWoocommerce,
+  SiTypescript,
+  SiJavascript,
+  SiNodedotjs,
+  SiReact,
+  SiNextdotjs,
+  SiGraphql,
+  SiTailwindcss,
+  SiPrisma,
+  SiPostgresql,
   SiMysql,
+  SiDocker,
+  SiGit,
+  SiFigma,
 } from "react-icons/si";
-import { BiLogoPostgresql } from "react-icons/bi";
 
 export const skills = [
-  {
-    icon: SiPhp,
-    text: "PHP",
-  },
-  {
-    icon: SiLaravel,
-    text: "Laravel",
-  },
-  {
-    icon: SiWordpress,
-    text: "Wordpress",
-  },
-  {
-    icon: SiJoomla,
-    text: "Joomla",
-  },
-  {
-    icon: SiTypescript,
-    text: "TypeScript",
-  },
-  {
-    icon: SiJavascript,
-    text: "JavaScript",
-  },
-  {
-    icon: SiReact,
-    text: "React",
-  },
-  {
-    icon: SiNextdotjs,
-    text: "Next",
-  },
-  {
-    icon: SiTailwindcss,
-    text: "Tailwind",
-  },
-  {
-    icon: SiHtml5,
-    text: "HTML5",
-  },
-  {
-    icon: SiCss3,
-    text: "CSS3",
-  },
-  {
-    icon: BiLogoPostgresql,
-    text: "PostgreSQL",
-  },
-  {
-    icon: SiMysql,
-    text: "Mysql",
-  },
-  {
-    icon: SiAmazonaws,
-    text: "AWS",
-  },
-  {
-    icon: SiFirebase,
-    text: "Firebase",
-  },
-  {
-    icon: SiGit,
-    text: "Git",
-  },
-  {
-    icon: SiBootstrap,
-    text: "Bootstrap",
-  },
-  {
-    icon: SiMui,
-    text: "MUI",
-  },
+  { icon: SiShopify, text: "Shopify" },
+  { icon: SiPhp, text: "PHP" },
+  { icon: SiLaravel, text: "Laravel" },
+  { icon: SiWordpress, text: "WordPress" },
+  { icon: SiWoocommerce, text: "WooCommerce" },
+  { icon: SiTypescript, text: "TypeScript" },
+  { icon: SiJavascript, text: "JavaScript" },
+  { icon: SiNodedotjs, text: "Node.js" },
+  { icon: SiReact, text: "React" },
+  { icon: SiNextdotjs, text: "Next.js" },
+  { icon: SiGraphql, text: "GraphQL" },
+  { icon: SiTailwindcss, text: "Tailwind" },
+  { icon: SiPrisma, text: "Prisma" },
+  { icon: SiPostgresql, text: "PostgreSQL" },
+  { icon: SiMysql, text: "MySQL" },
+  { icon: SiDocker, text: "Docker" },
+  { icon: SiGit, text: "Git" },
+  { icon: SiFigma, text: "Figma" },
 ];
 
 export interface Project {
@@ -101,156 +47,71 @@ export interface Project {
   tags: any[];
 }
 
+const tag = (name: string, color: string) => ({ name, color });
+const B = "blue-text-gradient", O = "orange-text-gradient", P = "pink-text-gradient", G = "green-text-gradient";
+
 export const projects: Project[] = [
   {
-    title: "Motivations AI Personality Assessment",
-    description: "It is the desire to do something because it is interesting, enjoyable, or personally meaningful. In the context of artificial intelligence (AI), intrinsic motivation is what drives an AI system to keep learning and improving itself.",
-    link: "https://motivationsai.com",
-    tags: [
-			{
-				name: "laravel",
-				color: "blue-text-gradient",
-			},
-			{
-				name: "tailwind",
-				color: "orange-text-gradient",
-			},
-			{
-				name: "artificialintelligence",
-				color: "blue-text-gradient",
-			},
-			{
-				name: "vanilajs",
-				color: "pink-text-gradient",
-			},
-		],
+    title: "NOBL Travel – Shopify Plus apps & checkout",
+    description:
+      "Custom Shopify app that prices UPS shipping at checkout from a warehouse packing and nesting engine, with backup rates and admin pages operations staff run without code. Four Shopify Functions, a Checkout UI extension, a theme app extension, plus multi-store image tools and Dawn/Prestige theme work across four regional stores.",
+    link: "https://nobltravel.com/",
+    tags: [tag("shopifyfunctions", B), tag("checkoutui", O), tag("reactrouter", P), tag("polaris", G), tag("prisma", B), tag("liquid", O)],
   },
   {
-    title: "Outside Chicago Website",
-    description: "The Outside Chicago website served as a comprehensive guide to activities available outside the city, offering detailed descriptions, locations, and amenities for various destinations.",
-    link: "https://outsidechicago.com/",
-    tags: [
-			{
-				name: "php",
-				color: "blue-text-gradient",
-			},
-			{
-				name: "bootstrap",
-				color: "pink-text-gradient",
-			},
-			{
-				name: "flexiblecontent",
-				color: "orange-text-gradient",
-			},
-			{
-				name: "vanilajs",
-				color: "red-text-gradient",
-			},
-			{
-				name: "customplugin",
-				color: "white-text-gradient",
-			},
-			{
-				name: "customtheme",
-				color: "green-text-gradient",
-			}
-		],
+    title: "Flo Pilates – landing pages & subscriptions",
+    description:
+      "A/B test arms, landing pages and quiz end cards built from Figma on a customized Prestige theme, with end cards tied to Appstle subscription plans.",
+    link: "https://pilatesflo.com/",
+    tags: [tag("shopify", B), tag("liquid", O), tag("prestige", P), tag("appstle", G)],
+  },
+  {
+    title: "MCode – motivation assessment platform",
+    description: "Built the motivation assessment product: assessments, results and account flows.",
+    link: "https://motivationcode.com/",
+    tags: [tag("laravel", B), tag("tailwind", O), tag("javascript", P)],
   },
   {
     title: "Essence",
-    description: "ESSENCE Communications is the number one media, technology, and commerce company dedicated to Black women and inspires a global audience of more than 20 million through diverse storytelling and immersive original content.",
-    link: "https://essence.com/",
-    tags: [
-			{
-				name: "php",
-				color: "blue-text-gradient",
-			},
-			{
-				name: "vanilajs",
-				color: "orange-text-gradient",
-			},
-			{
-				name: "bootstrap",
-				color: "green-text-gradient",
-			},
-			{
-				name: "customplugin",
-				color: "white-text-gradient",
-			},
-			{
-				name: "customtheme",
-				color: "pink-text-gradient",
-			}
-		],
+    description: "Full-stack developer on a custom WordPress theme and plugins for a national media brand.",
+    link: "https://www.essence.com/",
+    tags: [tag("php", B), tag("wordpress", O), tag("customtheme", P), tag("customplugin", G)],
   },
   {
-    title: "Dermatological Care",
-    description: "Dermatological care is critical to addressing health care inequity and we are expanding access to these services. Increasing access to dermatological care will allow for earlier detection of life-threatening conditions such as skin cancer and provide the preventative treatment necessary to help improve health inequities.",
-    link: "https://usdermatologypartners.com",
-    tags: [
-			{
-				name: "php",
-				color: "blue-text-gradient",
-			},
-			{
-				name: "bootstrap",
-				color: "green-text-gradient",
-			},
-			{
-				name: "customplugin",
-				color: "orange-text-gradient",
-			},
-			{
-				name: "customtheme",
-				color: "pink-text-gradient",
-			}
-		],
+    title: "U.S. Dermatology Partners",
+    description: "Custom WordPress CMS, theme and back-end features for a multi-state dermatology network.",
+    link: "https://usdermatologypartners.com/",
+    tags: [tag("php", B), tag("wordpress", O), tag("customtheme", P)],
   },
   {
-    title: "Jobs Portal Cointelegraph",
-    description: "Cointelegrapgh is a company based in the US which specializes in The most recent news about the crypto industry at Cointelegraph. Latest news about bitcoin, Ethereum, blockchain, mining, cryptocurrency prices, and more",
-    link: "https://jobs.cointelegraph.com",
-    tags: [
-			{
-				name: "php",
-				color: "blue-text-gradient",
-			},
-			{
-				name: "bootstrap",
-				color: "green-text-gradient",
-			},
-			{
-				name: "customplugin",
-				color: "orange-text-gradient",
-			},
-			{
-				name: "customtheme",
-				color: "pink-text-gradient",
-			}
-		],
+    title: "Cointelegraph Jobs",
+    description: "Job board built on a custom WordPress theme and plugins.",
+    link: "https://jobs.cointelegraph.com/",
+    tags: [tag("php", B), tag("wordpress", O), tag("customplugin", G)],
   },
   {
-    title: "Rudis",
-    description: "RUDIS is wrestling. RUDIS outfits athletes with premium gear, apparel, wrestling shoes, and training shoes.",
+    title: "Proven Optic",
+    description: "Shopify theme development with custom functionality on the Superstore theme.",
+    link: "https://provenoptic.com/",
+    tags: [tag("shopify", B), tag("liquid", O), tag("superstore", P)],
+  },
+  {
+    title: "Stache Cups",
+    description: "Shopify theme development with a custom homepage and custom functionality.",
+    link: "https://www.stachecups.com/",
+    tags: [tag("shopify", B), tag("liquid", O), tag("customtheme", P)],
+  },
+  {
+    title: "Lahore Cloth",
+    description: "Shopify theme development with custom functionality on the Ella theme.",
+    link: "https://lahorecloth.com/",
+    tags: [tag("shopify", B), tag("liquid", O), tag("ella", P)],
+  },
+  {
+    title: "RUDIS",
+    description: "Developer on the Shopify storefront for a wrestling gear brand.",
     link: "https://rudis.com/",
-    tags: [
-			{
-				name: "react",
-				color: "blue-text-gradient",
-			},
-			{
-				name: "tailwind",
-				color: "green-text-gradient",
-			},
-			{
-				name: "threejs",
-				color: "orange-text-gradient",
-			},
-			{
-				name: "emailjs",
-				color: "pink-text-gradient",
-			},
-		],
+    tags: [tag("shopify", B), tag("liquid", O)],
   },
 ];
 
@@ -264,40 +125,69 @@ export interface WorkExperience {
 
 export const workExperiences: WorkExperience[] = [
   {
+    company: "Nysonian Inc. (NOBL Travel, Flo Pilates)",
+    logo: "",
+    position: "Vertical Lead (Shopify & WordPress)",
+    description:
+      "Vertical Lead (Shopify & WordPress). Built custom Shopify apps (React Router, Polaris, Prisma, PostgreSQL), four Shopify Functions, a Checkout UI extension and a theme app extension; built multi-store image tools on the GraphQL Admin API; customized Dawn and Prestige themes across four regional stores; built A/B test arms and landing pages from Figma.",
+    years: "Jun 2026 - Dec 2026",
+  },
+  {
+    company: "Ikonic Solutions",
+    logo: "",
+    position: "Team Lead – PHP, WordPress & Shopify",
+    description:
+      "Team Lead – PHP, WordPress & Shopify. Led a 15-person team of developers, designers and QA delivering WordPress, WooCommerce and Shopify projects for US and Canadian clients, with 12–15 projects running at once. Built custom WordPress themes and plugins and Shopify themes.",
+    years: "Oct 2024 - Mar 2026",
+  },
+  {
+    company: "Jut-So",
+    logo: "",
+    position: "Senior Software Engineer",
+    description: "Senior Software Engineer. Built web applications with PHP, Laravel and JavaScript; built and optimized REST APIs and back-end services.",
+    years: "Jun 2024 - Oct 2024",
+  },
+  {
+    company: "Megatron Technologies",
+    logo: "",
+    position: "Technical Lead / Project Manager",
+    description: "Technical Lead / Project Manager. Led front-end and back-end teams across concurrent eCommerce and web projects; set development, QA and deployment practices.",
+    years: "Sep 2023 - Jun 2024",
+  },
+  {
     company: "Gubloo Technologies",
     logo: "/gubloo.png",
     position: "Senior Software Engineer",
-    description: "Oversee the technical aspects of all projects, ensuring quality and efficiency. Independently work on personal software projects, showcasing individual initiative and expertise.",
-    years: "Sep, 2022 - Dec, 2023",
+    description: "Senior Software Engineer. Led development of web applications and eCommerce systems.",
+    years: "Oct 2022 - Dec 2023",
   },
   {
     company: "Strategic Systems International",
-    logo: "/ssi.jpg", 
-    position: "Principle Software Engineer", 
-    description: "Develop, document, and test software to meet end-users' needs and align with business goals. Provide technical guidance to development teams, fostering a collaborative and innovative environment. Take ownership of personal projects, demonstrating self-driven initiative. Collaborate effectively within a team, contributing to a positive and productive work environment. Offer mentorship to team members, sharing knowledge and expertise",
-    years: "Feb, 2021 - Sep, 2022",
+    logo: "/ssi.jpg",
+    position: "Principal Software Engineer",
+    description: "Principal Software Engineer. Provided technical leadership across multiple projects; mentored developers and enforced coding standards.",
+    years: "Feb 2021 - Oct 2022",
   },
   {
     company: "Embrace IT Pakistan",
     logo: "/embraceit.jpeg",
     position: "Software Engineer",
-    description: "Provide technical guidance to development teams, ensuring the successful execution of projects. Independently work on personal software projects, showcasing individual initiative and expertise. Manage projects, ensuring timely delivery and adherence to quality standards. Communicate effectively with clients, addressing their needs and ensuring satisfaction.",
-    years: "Dec, 2018 - Feb, 2021",
+    description: "Software Engineer. Delivered full-stack web solutions, custom WordPress builds and eCommerce features, working directly with clients.",
+    years: "Feb 2018 - Feb 2021",
   },
   {
-    company: "IPLEX Technologies",
+    company: "iPlex Technologies",
     logo: "/iplex.jpeg",
-    position: "Sr. Web Developer",
-    description: "Provide technical guidance to development teams, ensuring project success. Independently work on personal projects, demonstrating creativity and technical proficiency. Manage projects and products, overseeing the entire development lifecycle. Focus on client retention through effective communication and understanding of client needs. Provide leadership and mentorship to foster a collaborative and highperforming team",
-    years: "Aug, 2013 - Dec, 2018",
+    position: "Senior Web Developer",
+    description: "Senior Web Developer. Built custom WordPress themes and plugins; maintained and optimized eCommerce platforms.",
+    years: "Aug 2013 - Feb 2018",
   },
   {
     company: "Riphah International University",
     logo: "/riphah.jpg",
     position: "Student",
-    description:
-      "I graduated with a Bachelor in Software Engineering from Riphah International University, Islamabad.",
-    years: "Jan, 2009 - Jan, 2013",
+    description: "BS Software Engineering, Riphah International University, Islamabad.",
+    years: "2009 - 2012",
   },
 ];
 
@@ -305,8 +195,8 @@ export const aboutYou = {
   name: "Awais Ahmed Khan",
   phone: "+923335213118",
   description:
-    "👋 Hi, I’m @aakhan-me 👀 I’m interested in Learning and development 🌱 I’m currently learning python and reactjs 💞️ I’m looking to collaborate on open source projects",
-  yearsOfExperience: "10 years",
+    "Senior Shopify & Full-Stack Developer. Remote (UTC+5) or on-site in Islamabad / Rawalpindi.",
+  yearsOfExperience: "10+ years",
   location: "Islamabad, Pakistan",
   email: "awaiskhan_yousufzai@hotmail.com",
 };
@@ -314,11 +204,13 @@ export const aboutYou = {
 export const logoText = "@aakhan";
 
 export const marketingHeadlines = {
-  mainHeadline: "Versatile Product Manager & Web Developer | 10+ Years Experience",
-  subHeadline: "With over 10 years of experience in product management and ownership, coupled with a specialization in web development, I bring a versatile skill set to the table. As a dedicated team player, I thrive in collaborative environments while also excelling in independent project work. My expertise spans across a robust tech stack including PHP (Laravel, WordPress), JavaScript (React.js, Next.js, Alpine.js), and CSS (TailwindCSS, Bootstrap, Material UI). Additionally, I have a keen eye for quality assurance, with proficiency in writing test cases and conducting testing using tools like JMeter and Postman. Let's connect and explore opportunities for collaboration and growth!",
+  mainHeadline: "Senior Shopify & Full-Stack Developer | 10+ Years Experience",
+  subHeadline:
+    "I build custom Shopify apps, Shopify Functions and checkout extensions, and customize Online Store 2.0 themes for multi-store Shopify Plus brands. Before Shopify, I spent a decade building WordPress, WooCommerce and Laravel sites for US and Canadian clients, including Essence, U.S. Dermatology Partners and Cointelegraph, and led delivery teams of up to 15 people. Stack: Shopify (Liquid, Functions, Checkout UI extensions, GraphQL Admin API, Polaris), PHP and Laravel, TypeScript, Node.js, React, Next.js and Tailwind CSS.",
 };
 
 export const websiteMetadata = {
-  title: "Awais Ahmed Khan | Full Stack Developer",
-  description: "👋 Hi, I’m @aakhan-me 👀 I’m interested in Learning and development 🌱 I’m currently learning python and reactjs 💞️ I’m looking to collaborate on open source projects.",
+  title: "Awais Ahmed Khan | Senior Shopify & Full-Stack Developer",
+  description:
+    "Senior Shopify and full-stack developer with 10+ years in eCommerce: custom Shopify apps, Shopify Functions, checkout extensions and Online Store 2.0 themes, plus WordPress, WooCommerce and Laravel.",
 };

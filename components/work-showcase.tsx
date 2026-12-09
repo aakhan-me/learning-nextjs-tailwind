@@ -18,8 +18,18 @@ export default function WorkShowcase({
         <div className="flex flex-col sm:flex-row justify-between">
           <div className="flex items-center space-x-4 mb-2 sm:mb-0">
             <Avatar>
-              <AvatarImage src={experience.logo} />
-              <AvatarFallback>AB</AvatarFallback>
+              {experience.logo ? (
+                <AvatarImage src={experience.logo} alt={`${experience.company} logo`} />
+              ) : null}
+              <AvatarFallback>
+                {experience.company
+                  .split(/\s+/)
+                  .filter((w) => /^[A-Za-z]/.test(w))
+                  .slice(0, 2)
+                  .map((w) => w[0])
+                  .join("")
+                  .toUpperCase()}
+              </AvatarFallback>
             </Avatar>
             <h3 className="font-semibold leading-none tracking-tight">
               {experience.company}
