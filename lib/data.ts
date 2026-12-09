@@ -195,7 +195,7 @@ export const aboutYou = {
   name: "Awais Ahmed Khan",
   phone: "+923335213118",
   description:
-    "Senior Shopify & Full-Stack Developer. Remote (UTC+5) or on-site in Islamabad / Rawalpindi.",
+    "Full Stack Web Developer. Remote (UTC+5) or on-site in Islamabad / Rawalpindi.",
   yearsOfExperience: "10+ years",
   location: "Islamabad, Pakistan",
   email: "awaiskhan_yousufzai@hotmail.com",
@@ -204,13 +204,13 @@ export const aboutYou = {
 export const logoText = "@aakhan";
 
 export const marketingHeadlines = {
-  mainHeadline: "Senior Shopify & Full-Stack Developer | 10+ Years Experience",
+  mainHeadline: "Full Stack Web Developer | 10+ Years Experience",
   subHeadline:
     "I build custom Shopify apps, Shopify Functions and checkout extensions, and customize Online Store 2.0 themes for multi-store Shopify Plus brands. Before Shopify, I spent a decade building WordPress, WooCommerce and Laravel sites for US and Canadian clients, including Essence, U.S. Dermatology Partners and Cointelegraph, and led delivery teams of up to 15 people. Stack: Shopify (Liquid, Functions, Checkout UI extensions, GraphQL Admin API, Polaris), PHP and Laravel, TypeScript, Node.js, React, Next.js and Tailwind CSS.",
 };
 
 export const websiteMetadata = {
-  title: "Awais Ahmed Khan | Senior Shopify & Full-Stack Developer",
+  title: "Awais Ahmed Khan | Full Stack Web Developer",
   description:
-    "Senior Shopify and full-stack developer with 10+ years in eCommerce: custom Shopify apps, Shopify Functions, checkout extensions and Online Store 2.0 themes, plus WordPress, WooCommerce and Laravel.",
+    "Full stack web developer with 10+ years in eCommerce, specializing in Shopify: custom Shopify apps, Shopify Functions, checkout extensions and Online Store 2.0 themes, plus WordPress, WooCommerce and Laravel.",
 };
