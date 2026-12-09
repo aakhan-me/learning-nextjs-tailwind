@@ -36,5 +36,8 @@
   "devDependencies": {
     "@tailwindcss/aspect-ratio": "^0.4.2",
     "tailwindcss-animate": "^1.0.6"
+  },
+  "engines": {
+    "node": "26.x"
   }
 }
