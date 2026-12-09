@@ -130,7 +130,7 @@ export interface WorkExperience {
 export const workExperiences: WorkExperience[] = [
   {
     company: "Nysonian Inc. (NOBL Travel, Flo Pilates)",
-    logo: "",
+    logo: "/nysonian.webp",
     position: "Vertical Lead (Shopify & WordPress)",
     description:
       "Vertical Lead (Shopify & WordPress). Built custom Shopify apps (React Router, Polaris, Prisma, PostgreSQL), four Shopify Functions, a Checkout UI extension and a theme app extension; built multi-store image tools on the GraphQL Admin API; customized Dawn and Prestige themes across four regional stores; built A/B test arms and landing pages from Figma.",
@@ -138,7 +138,7 @@ export const workExperiences: WorkExperience[] = [
   },
   {
     company: "Ikonic Solutions",
-    logo: "",
+    logo: "/ikonic.webp",
     position: "Team Lead – PHP, WordPress & Shopify",
     description:
       "Team Lead – PHP, WordPress & Shopify. Led a 15-person team of developers, designers and QA delivering WordPress, WooCommerce and Shopify projects for US and Canadian clients, with 12–15 projects running at once. Built custom WordPress themes and plugins and Shopify themes.",
@@ -146,14 +146,14 @@ export const workExperiences: WorkExperience[] = [
   },
   {
     company: "Jut-So",
-    logo: "",
+    logo: "/jutso.webp",
     position: "Senior Software Engineer",
     description: "Senior Software Engineer. Built web applications with PHP, Laravel and JavaScript; built and optimized REST APIs and back-end services.",
     years: "Jun 2024 - Oct 2024",
   },
   {
     company: "Megatron Technologies",
-    logo: "",
+    logo: "/megatron.svg",
     position: "Technical Lead / Project Manager",
     description: "Technical Lead / Project Manager. Led front-end and back-end teams across concurrent eCommerce and web projects; set development, QA and deployment practices.",
     years: "Sep 2023 - Jun 2024",
