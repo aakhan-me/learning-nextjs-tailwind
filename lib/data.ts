@@ -308,7 +308,7 @@ export const aboutYou = {
     "👋 Hi, I’m @aakhan-me 👀 I’m interested in Learning and development 🌱 I’m currently learning python and reactjs 💞️ I’m looking to collaborate on open source projects",
   yearsOfExperience: "10 years",
   location: "Islamabad, Pakistan",
-  email: "info@awaisworks.com",
+  email: "awaiskhan_yousufzai@hotmail.com",
 };
 
 export const logoText = "@aakhan";
