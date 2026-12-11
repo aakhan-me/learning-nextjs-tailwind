@@ -1,0 +1,6 @@
+exception_id,terminal,event_type,carrier_code,event_ts,ts_is_utc,confidence,notes
+CPX-88213,Terminal 3,missed_pickup,SWFT,2026-08-14 09:12:00,no,high,
+CPX-88214,Terminal 3,doc_mismatch,SWFT,2026-08-14 09:45:00,no,high,seconds missing in source; set to :00
+CPX-88215,Terminal 3,missed_pickup,SWFT,2026-08-14 10:03:00,yes,low,"terminal 'T3' -> 'Terminal 3'; source marked UTC (Z); other rows have no timezone - kept as-is, needs confirmation of the terminal's local zone"
+CPX-88216,Terminal 3,doc_mismatch,,2026-08-14 11:47:00,no,low,carrier_code missing or invalid - needs Corrigan Peak to confirm
+CPX-88217,Terminal 3,carrier_substitution,RLCX,2026-08-15 08:02:00,no,high,seconds missing in source; set to :00
